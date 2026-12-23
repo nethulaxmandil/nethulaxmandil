@@ -1,21 +1,15 @@
 <div align="center">
 <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
-<h1>Nethula Mandil</h1>
+<h1>I"m Nethula Mandil</h1>
 <p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Hey+there%21;Welcome+to+my+GitHub%21;Feel+free+to+look+around" alt="Hello There!" /></a></p>
-<p><a href="https://github.com/nethulaxmandil"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
-<p><img src="https://komarev.com/ghpvc/?username=nethulaxmandil&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/nethulaxmandil?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
+<p><a href="https://github.com/nethulaxmandil"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a>
+<a href="https://x.com/NethulaMandil"><img src="https://img.shields.io/badge/-Follow-000000?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=x&amp;logoColor=white" alt="X: Follow" /></a>
+<a href="https://scratch.mit.edu/users/NoName_Boy/">
+  <img src="https://img.shields.io/badge/Scratch-Follow-FFAB19?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=scratch&amp;logoColor=white" alt="Scratch: Follow" />
+</a></p>
+<p><img src="https://img.shields.io/github/followers/nethulaxmandil?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
 <img src="https://img.shields.io/github/stars/nethulaxmandil?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
 </div>
-
-## About
-
-<table>
-<tbody>
-<tr><td align="left"><b>Core stack</b></td><td align="left">Python</td></tr>
-<tr><td align="left"><b>On GitHub</b></td><td align="left">2 repositories · 2 stars</td></tr>
-</tbody>
-</table>
 
 ## Featured projects
 
@@ -23,34 +17,28 @@
 
 A sleek terminal-based Formula 1 dashboard built with Python and Rich — displaying upcoming Grand Prix session schedules and live Driver &amp; Constructor standings
 
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">Python</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">1</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/nethulaxmandil/DeltaGrid">DeltaGrid</a></td></tr>
-</tbody>
-</table>
+<p>
+  <img src="https://img.shields.io/badge/Python-e6ecf2?style=flat&amp;logo=python&amp;logoColor=3572A5" alt="Python" />
+  <img src="https://img.shields.io/github/last-commit/nethulaxmandil/DeltaGrid?logo=github" alt="Last Commit" />
+</p>
 
 ### <a href="https://github.com/nethulaxmandil/GasCalc">GasCalc</a>
 
 A simple Python calculator for calculating Pressure, Volume, Moles, and Temperature using the Ideal Gas Law (PV = nRT)
 
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">Python</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">1</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/nethulaxmandil/GasCalc">GasCalc</a></td></tr>
-</tbody>
-</table>
+<p>
+  <img src="https://img.shields.io/badge/Python-e6ecf2?style=flat&amp;logo=python&amp;logoColor=3572A5" alt="Python" />
+  <img src="https://img.shields.io/github/last-commit/nethulaxmandil/GasCalc?logo=github" alt="Last Commit" />
+</p>
+
 
 ## Skills
 
 ### Languages
-
-<p><img src="https://skillicons.dev/icons?i=python&theme=dark&perline=12" alt="Python" /></p>
-
-## Contact
-
-<a href="https://github.com/nethulaxmandil">GitHub</a>
+<p>
+  <img src="https://skillicons.dev/icons?i=python&theme=dark&perline=12" alt="Python" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/scratch/FFAB19" alt="Scratch" width="48" height="48" />
+</p>
 
 <img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
