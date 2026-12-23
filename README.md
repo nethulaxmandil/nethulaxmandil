@@ -15,7 +15,7 @@
 
 ### <a href="https://github.com/nethulaxmandil/DeltaGrid">DeltaGrid</a>
 
-A sleek terminal-based Formula 1 dashboard built with Python and Rich — displaying upcoming Grand Prix session schedules and live Driver &amp; Constructor standings
+A sleek terminal-based Formula 1 dashboard built with Python and Rich, displaying upcoming Grand Prix session schedules and live Driver &amp; Constructor standings
 
 <p>
   <img src="https://img.shields.io/badge/Python-e6ecf2?style=flat&amp;logo=python&amp;logoColor=3572A5" alt="Python" />
