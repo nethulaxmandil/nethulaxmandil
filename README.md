@@ -35,12 +35,10 @@ An interactive Python CLI calculator for solving Pressure, Volume, Moles, and Te
 
 &nbsp;
 
-## Skills & Tools
+## Skills
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py" alt="Python" height="48" />
   <img src="./img/scratch.svg" alt="Scratch" width="48" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=git" alt="Git" height="48" />
 </p>
 
 <img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
