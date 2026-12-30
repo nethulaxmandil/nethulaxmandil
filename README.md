@@ -15,7 +15,7 @@
 
 ### <a href="https://github.com/nethulaxmandil/DeltaGrid"><img src="https://img.shields.io/badge/DeltaGrid-7c3aed?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="DeltaGrid" /></a>
 
-A sleek terminal-based Formula 1 dashboard built with Python and Rich, displaying upcoming Grand Prix session schedules and live Driver &amp; Constructor standings
+A sleek terminal-based Formula 1 dashboard built with Python and Rich, displaying upcoming Grand Prix session schedules and live Driver &amp; Constructor standings.
 
 <p>
   <img src="https://img.shields.io/badge/Python-e6ecf2?style=flat&amp;logo=python&amp;logoColor=3572A5" alt="Python" />
@@ -23,9 +23,19 @@ A sleek terminal-based Formula 1 dashboard built with Python and Rich, displayin
   <img src="https://img.shields.io/github/last-commit/nethulaxmandil/DeltaGrid?logo=github" alt="Last Commit" />
 </p>
 
+### <a href="https://github.com/nethulaxmandil/Pokemon-Battle-2.0"><img src="https://img.shields.io/badge/Pokemon%20Battle%202.0-7c3aed?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=scratch&amp;logoColor=white" alt="POKEMON BATTLE 2.0" /></a>
+
+A work-in-progress pixel-art battle game built in Scratch featuring Solo and Duo modes, arena visuals, and quick-access home and music controls.
+
+<p>
+  <img src="https://img.shields.io/badge/Status-Work%20in%20Progress-dc2626?style=flat" alt="Work in Progress" /><br>
+  <img src="https://img.shields.io/badge/Scratch-FFAB19?style=flat&amp;logo=scratch&amp;logoColor=white" alt="Scratch" />
+  <img src="https://img.shields.io/github/last-commit/nethulaxmandil/POKEMON-BATTLE-2.0?logo=github" alt="Last Commit" />
+</p>
+
 ### <a href="https://github.com/nethulaxmandil/GasCalc"><img src="https://img.shields.io/badge/GasCalc-7c3aed?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GasCalc" /></a>
 
-An interactive Python CLI calculator for solving Pressure, Volume, Moles, and Temperature using the Ideal Gas Law (PV = nRT)
+An interactive Python CLI calculator for solving Pressure, Volume, Moles, and Temperature using the Ideal Gas Law (PV = nRT).
 
 <p>
   <img src="https://img.shields.io/badge/Python-e6ecf2?style=flat&amp;logo=python&amp;logoColor=3572A5" alt="Python" />
