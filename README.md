@@ -25,7 +25,7 @@ A sleek terminal-based Formula 1 dashboard built with Python and Rich, displayin
 
 ### <a href="https://github.com/nethulaxmandil/Pokemon-Battle-2.0"><img src="https://img.shields.io/badge/Pokemon%20Battle%202.0-7c3aed?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=scratch&amp;logoColor=white" alt="POKEMON BATTLE 2.0" /></a>
 
-A work-in-progress pixel-art battle game built in Scratch featuring Solo and Duo modes, arena visuals, and quick-access home and music controls.
+A pixel-art battle game built in Scratch with custom arena visuals, Solo and Duo modes, and a clean, easy to navigate interface.
 
 <p>
   <img src="https://img.shields.io/badge/Status-Work%20in%20Progress-dc2626?style=flat" alt="Work in Progress" /><br>
