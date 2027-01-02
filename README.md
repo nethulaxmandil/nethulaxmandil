@@ -23,16 +23,6 @@ A sleek terminal-based Formula 1 dashboard built with Python and Rich, displayin
   <img src="https://img.shields.io/github/last-commit/nethulaxmandil/DeltaGrid?logo=github" alt="Last Commit" />
 </p>
 
-<a href="https://github.com/nethulaxmandil/Pokemon-Battle-2.0"><img src="./img/pokemon-battle.svg" alt="Pokemon Battle 2.0" height="46" /></a>
-
-A pixel-art battle game built in Scratch with custom arena visuals, Solo and Duo modes, and a clean, easy to navigate interface.
-
-<p>
-  <img src="https://img.shields.io/badge/Status-Work%20in%20Progress-dc2626?style=flat" alt="Work in Progress" /><br>
-  <img src="https://img.shields.io/badge/Scratch-FFAB19?style=flat&amp;logo=scratch&amp;logoColor=white" alt="Scratch" />
-  <img src="https://img.shields.io/github/last-commit/nethulaxmandil/POKEMON-BATTLE-2.0?logo=github" alt="Last Commit" />
-</p>
-
 <a href="https://github.com/nethulaxmandil/GasCalc"><img src="./img/gascalc.svg" alt="GasCalc" height="46" /></a>
 
 An interactive Python CLI calculator for solving Pressure, Volume, Moles, and Temperature using the Ideal Gas Law (PV = nRT).
@@ -41,6 +31,16 @@ An interactive Python CLI calculator for solving Pressure, Volume, Moles, and Te
   <img src="https://img.shields.io/badge/Python-e6ecf2?style=flat&amp;logo=python&amp;logoColor=3572A5" alt="Python" />
   <img src="https://img.shields.io/badge/Rich-312e81?style=flat" alt="Rich" />
   <img src="https://img.shields.io/github/last-commit/nethulaxmandil/GasCalc?logo=github" alt="Last Commit" />
+</p>
+
+<a href="https://github.com/nethulaxmandil/Pokemon-Battle-2.0"><img src="./img/pokemon-battle.svg" alt="Pokemon Battle 2.0" height="46" /></a>
+
+A pixel-art battle game built in Scratch with custom arena visuals, Solo and Duo modes, and a clean, easy to navigate interface.
+
+<p>
+  <img src="https://img.shields.io/badge/Status-Work%20in%20Progress-dc2626?style=flat" alt="Work in Progress" /><br>
+  <img src="https://img.shields.io/badge/Scratch-FFAB19?style=flat&amp;logo=scratch&amp;logoColor=white" alt="Scratch" />
+  <img src="https://img.shields.io/github/last-commit/nethulaxmandil/POKEMON-BATTLE-2.0?logo=github" alt="Last Commit" />
 </p>
 
 &nbsp;
