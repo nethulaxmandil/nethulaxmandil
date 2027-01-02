@@ -13,7 +13,7 @@
 
 ## Featured projects
 
-### <a href="https://github.com/nethulaxmandil/DeltaGrid"><img src="https://img.shields.io/badge/DeltaGrid-7c3aed?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="DeltaGrid" /></a>
+<a href="https://github.com/nethulaxmandil/DeltaGrid"><img src="./img/deltagrid.svg" alt="DeltaGrid" height="46" /></a>
 
 A sleek terminal-based Formula 1 dashboard built with Python and Rich, displaying upcoming Grand Prix session schedules and live Driver &amp; Constructor standings.
 
@@ -23,7 +23,7 @@ A sleek terminal-based Formula 1 dashboard built with Python and Rich, displayin
   <img src="https://img.shields.io/github/last-commit/nethulaxmandil/DeltaGrid?logo=github" alt="Last Commit" />
 </p>
 
-### <a href="https://github.com/nethulaxmandil/Pokemon-Battle-2.0"><img src="https://img.shields.io/badge/Pokemon%20Battle%202.0-7c3aed?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=scratch&amp;logoColor=white" alt="POKEMON BATTLE 2.0" /></a>
+<a href="https://github.com/nethulaxmandil/Pokemon-Battle-2.0"><img src="./img/pokemon-battle.svg" alt="Pokemon Battle 2.0" height="46" /></a>
 
 A pixel-art battle game built in Scratch with custom arena visuals, Solo and Duo modes, and a clean, easy to navigate interface.
 
@@ -33,7 +33,7 @@ A pixel-art battle game built in Scratch with custom arena visuals, Solo and Duo
   <img src="https://img.shields.io/github/last-commit/nethulaxmandil/POKEMON-BATTLE-2.0?logo=github" alt="Last Commit" />
 </p>
 
-### <a href="https://github.com/nethulaxmandil/GasCalc"><img src="https://img.shields.io/badge/GasCalc-7c3aed?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GasCalc" /></a>
+<a href="https://github.com/nethulaxmandil/GasCalc"><img src="./img/gascalc.svg" alt="GasCalc" height="46" /></a>
 
 An interactive Python CLI calculator for solving Pressure, Volume, Moles, and Temperature using the Ideal Gas Law (PV = nRT).
 
